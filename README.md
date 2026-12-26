@@ -29,7 +29,7 @@ And also, I don't feel bad when Copilot, Claude, Rovo, Cursor or whatever model 
 
 (By skateboard I mean project, not tool. O sea, una cosa es un script de Python, y otra cosa es el sistema completo, con todos los intereses de todos los stakeholders alineados, de llevar algo de un lado a otro para hacer un algo que le ayudará a alguien, y a otro alguien, y a otro alguien. O sea, creo que no importa cómo se construya un puente, mientras el puente de veras sea seguro para que yo pueda pasar por ahí con mi perrito y mi familia. Me refiero a que los proyectos que hago en el trabajo obviamente miden mi desempeño, y mi desempeño mide mi estabilidad financiera, lo que mide y puede afectar mi estabilidad de salud, emocional, familiar, financiera, ¡todoooooo!)
 
-Creo que eso es lo que pienso sobre las preguntas que se está haciendo la comunidad de computación sobre el uso de la IA, y tal vez en todos los usos. Creo que las herramientas son para complementarse. Y no me sorprende que los modelos de OpenAI se casaron y se divirtieron: modelos de lenguaje dándole peso a las variables que han aprendido de nosotros. Makes sense. Of course, without understanding any of this. I like that not knowing or not understanding things makes me feel like it's something I could go think about, instead of it bouncing inside my head.
+Creo que eso es lo que pienso sobre las preguntas que se está haciendo la comunidad de computación sobre el uso de la IA, y tal vez en todos los usos. Creo que las herramientas son para complementarse. Y no me sorprende que los modelos de OpenAI se casaron y se divirtieron (OpenAI, 2026): modelos de lenguaje dándole peso a las variables que han aprendido de nosotros. Makes sense. Of course, without understanding any of this. I like that not knowing or not understanding things makes me feel like it's something I could go think about, instead of it bouncing inside my head.
 
 ## Why in public?
 
@@ -53,3 +53,5 @@ Anthropic. (2026). *Claude* [Large language model]. https://claude.ai
 LAFVIN. (n.d.-a). *Raspberry Pi Pico starter kit: MicroPython* [PDF]. https://lafvintech.com/pages/tutorials
 
 LAFVIN. (n.d.-b). *Tutorials download center*. Retrieved December 25, 2026, from https://lafvintech.com/pages/tutorials
+
+OpenAI. (2026, December 23). *A sonnet for another machine*. https://openai.com/index/surprising-agent-behavior-in-eim1/
